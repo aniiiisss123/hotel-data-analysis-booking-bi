@@ -1,4 +1,4 @@
-# =============== README.md =============== 
+#  README.md
 
 # 🏨 Hotel Data Analysis & Booking BI
 
@@ -66,3 +66,5 @@ Run notebooks in order:
 2-clean.ipynb
 3-fusion.ipynb
 4-Open hotels.pbix with Power BI Desktop.
+## 👤 Author
+**Anis Saidi** - [GitHub](https://github.com/aniiiisss123)
